@@ -1,0 +1,19 @@
+# API Keys and Secrets
+.env
+*.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Streamlit local configurations
+.streamlit/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+miniconda3/
+
+# Large data files (Optional: ignore if you don't want the PDF on GitHub)
+*.pdf
