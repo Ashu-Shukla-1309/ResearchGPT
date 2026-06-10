@@ -185,7 +185,7 @@ What is the exact equation used to define the Riemannian cross-covariance at poi
 | Component              | Technology                 |
 | ---------------------- | -------------------------- |
 | Frontend               | Streamlit                  |
-| LLM                    | Gemini 1.5 Pro             |
+| LLM                    | Gemini 1.5 Pro or Others   |
 | Embeddings             | Gemini Embedding 2 Preview |
 | Framework              | LangChain (LCEL)           |
 | Vector Database        | ChromaDB                   |
